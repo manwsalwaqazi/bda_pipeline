@@ -1,0 +1,13 @@
+pyspark
+pandas
+numpy
+kafka-python
+transformers
+torch
+nltk
+spacy
+pymongo[srv]
+matplotlib
+seaborn
+prefect
+

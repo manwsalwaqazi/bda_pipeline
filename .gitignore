@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+*.log
+*.csv
+*.json
+kafka_files/*.key
+kafka_files/*.cert
+kafka_files/*.pem
+data_lake/
+.env
+
+
+# Kafka secrets
+kafka_files/*.pem
+kafka_files/*.cert
+kafka_files/*.key
+
+# MongoDB / Env
+.env
+
+# Data
+data/
+data_lake/
+
+# Colab paths
+/content/drive/
+
+# Python cache
+__pycache__/
