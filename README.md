@@ -192,12 +192,6 @@ pip install -r requirements.txt
 * MongoDB Atlas: [https://www.mongodb.com/cloud/atlas](https://www.mongodb.com/cloud/atlas)
 * Prefect: [https://docs.prefect.io/](https://docs.prefect.io/)
 
----
-
-## Author
-
-**Man-W-Salwa Qazi**
-Big Data & Cloud Computing Project
 
 ---
 
@@ -210,4 +204,8 @@ This project demonstrates **real-world cloud data engineering practices**, inclu
 * ML integration in big data workflows
 * End-to-end automation
 
+---
 
+## Author
+
+**Man-W-Salwa Qazi**
