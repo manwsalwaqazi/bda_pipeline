@@ -9,7 +9,7 @@ All development and execution were done in **Google Colab**.
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 **Data Flow:**
 
@@ -118,20 +118,12 @@ pip install -r requirements.txt
 
 ## How to Run
 
-### Option 1: Google Colab (Recommended)
+### Google Colab 
 
 1. Open `project.ipynb`
 2. Mount Google Drive
 3. Set environment variables
 4. Run cells sequentially
-
-### Option 2: Prefect Automation
-
-Run the automated pipeline:
-
-```python
-python scripts/prefect_flow.py
-```
 
 ---
 
@@ -177,8 +169,6 @@ python scripts/prefect_flow.py
 * Scalable pipeline handling >5GB data
 * Fault-tolerant Kafka ingestion
 
-> Sample visualizations and outputs are available in the `results/` folder.
-
 ---
 
 ## Key Highlights
@@ -204,7 +194,7 @@ python scripts/prefect_flow.py
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Man-W-Salwa Qazi**
 Big Data & Cloud Computing Project
